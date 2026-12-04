@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NORDA — Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Переключатели языка и темы (работают на чистом CSS) -->
+  <input type="radio" name="lang" id="lang-uk" class="state" checked>
+  <input type="radio" name="lang" id="lang-en" class="state">
+  <input type="checkbox" id="theme-toggle" class="state">
+
+  <!-- Верхняя полоска -->
+  <div class="topbar">
+    <span class="uk">Безкоштовна доставка від 2 500 ₴ · Повернення 30 днів</span>
+    <span class="en">Free delivery over 2,500 UAH · 30-day returns</span>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header">
+    <a href="#top" class="logo" id="top">NORDA<i></i></a>
+
+    <nav class="nav">
+      <a href="#collection"><span class="uk">Нова колекція</span><span class="en">New arrivals</span></a>
+      <a href="#women"><span class="uk">Жінкам</span><span class="en">Women</span></a>
+      <a href="#men"><span class="uk">Чоловікам</span><span class="en">Men</span></a>
+      <a href="#about"><span class="uk">Про нас</span><span class="en">About</span></a>
+    </nav>
+
+    <div class="tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <label for="lang-uk">UA</label>
+        <label for="lang-en">EN</label>
+      </div>
+      <label for="theme-toggle" class="theme-btn" aria-label="Theme">
+        <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g></svg>
+      </label>
+      <a href="#" class="bag" aria-label="Bag">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1 12H6L5 8zM9 8a3 3 0 0 1 6 0"/></svg>
+        <b>0</b>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="uk">Зима 2026</span><span class="en">Winter 2026</span></p>
+        <h1>
+          <span class="uk">НОВИЙ<br>ДРОП</span>
+          <span class="en">NEW<br>DROP</span>
+        </h1>
+        <p class="lead">
+          <span class="uk">Шість образів сезону: від смарагдового трикотажу до бордового блейзера. Створено, щоб виділятися.</span>
+          <span class="en">Six looks for the season: from emerald knitwear to a burgundy blazer. Made to stand out.</span>
+        </p>
+        <a href="#collection" class="btn">
+          <span class="uk">Дивитись колекцію</span><span class="en">Shop the collection</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <span class="stamp">26</span>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>NEW COLLECTION ✦ NORDA WINTER 26 ✦ NEW COLLECTION ✦ NORDA WINTER 26 ✦ NEW COLLECTION ✦ NORDA WINTER 26 ✦ </span>
+        <span>NEW COLLECTION ✦ NORDA WINTER 26 ✦ NEW COLLECTION ✦ NORDA WINTER 26 ✦ NEW COLLECTION ✦ NORDA WINTER 26 ✦ </span>
+      </div>
+    </div>
+
+    <!-- Новая коллекция -->
+    <section class="collection" id="collection">
+      <div class="section-head">
+        <h2>
+          <span class="uk">Нова колекція</span>
+          <span class="en">New collection</span>
+        </h2>
+        <p>
+          <span class="uk">6 позицій · Зима 2026</span>
+          <span class="en">6 items · Winter 2026</span>
+        </p>
+      </div>
+
+      <div class="grid">
+
+        <!-- 1. Фрагмент -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Верхній одяг</span><span class="en">Outerwear</span></span>
+            <img src="images/look5.jpe" alt="Patchwork denim jacket" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Куртка «Фрагмент»</span><span class="en">“Fragment” jacket</span></h3>
+              <div class="price">3 590 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Печворк із деніму</span><span class="en">Patchwork denim</span></p>
+            <p class="desc">
+              <span class="uk">Асиметрична куртка в стилі печворк із деніму різних відтінків. Контрастні вставки, необроблені краї та зміщена металева блискавка створюють виразний вуличний силует. Чудово поєднується з базовими штанами та масивним взуттям.</span>
+              <span class="en">An asymmetric patchwork jacket made from denim in different shades. Contrasting inserts, raw edges and an offset metal zip create a bold streetwear silhouette. Pairs perfectly with basic trousers and chunky shoes.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+        <!-- 2. Акварель -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Сукня</span><span class="en">Dress</span></span>
+            <img src="images/look3.jpe" alt="Watercolour floral midi dress" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Сукня «Акварель»</span><span class="en">“Watercolour” dress</span></h3>
+              <div class="price">3 890 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Квіткове міді</span><span class="en">Floral midi</span></p>
+            <p class="desc">
+              <span class="uk">Легка сукня довжини міді з об’ємними рукавами та акварельним квітковим принтом у теплих пісочно-блакитних тонах. Пояс на талії підкреслює силует, а делікатні волани внизу додають руху легкості.</span>
+              <span class="en">A light midi-length dress with voluminous sleeves and a watercolour floral print in warm sand and blue tones. A waist belt defines the silhouette, while delicate ruffles at the hem add a sense of movement and lightness.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+        <!-- 3. Графіка -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Комплект</span><span class="en">Set</span></span>
+            <img src="images/look2.jpe" alt="Plaid shirt and cargo trousers" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Комплект «Графіка»</span><span class="en">“Graphic” set</span></h3>
+              <div class="price">3 190 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Картата сорочка та штани карго</span><span class="en">Plaid shirt and cargo trousers</span></p>
+            <p class="desc">
+              <span class="uk">Практичний дует для повсякденних образів: вільна сорочка у велику графічну клітинку та штани карго глибокого оливкового відтінку зі зручними бічними кишенями. Можна носити разом або комбінувати окремо.</span>
+              <span class="en">A practical duo for everyday looks: a relaxed shirt in a large graphic check and deep olive cargo trousers with handy side pockets. Wear them together or style each piece separately.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+        <!-- 4. Смарагд -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Комплект</span><span class="en">Set</span></span>
+            <img src="images/look1.jpe" alt="Emerald knit sweater and midi skirt" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Комплект «Смарагд»</span><span class="en">“Emerald” set</span></h3>
+              <div class="price">4 290 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">В’язаний джемпер і спідниця міді</span><span class="en">Knit sweater and midi skirt</span></p>
+            <p class="desc">
+              <span class="uk">Затишний трикотажний комплект насиченого смарагдового кольору. Об’ємний джемпер із фактурною косою в’язкою та коміром-стійкою гармонійно доповнює пряма спідниця міді в рубчик — комфортний варіант для прохолодної погоди.</span>
+              <span class="en">A cosy knitted set in a rich emerald colour. A voluminous sweater with textured cable knit and a stand collar is complemented by a straight ribbed midi skirt, a comfortable choice for chilly weather.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+        <!-- 5. Бастіон -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Верхній одяг</span><span class="en">Outerwear</span></span>
+            <img src="images/look4.jpe" alt="Utility jacket with turtleneck" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Куртка «Бастіон»</span><span class="en">“Bastion” jacket</span></h3>
+              <div class="price">4 990 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Утилітарна куртка з водолазкою</span><span class="en">Utility jacket with turtleneck</span></p>
+            <p class="desc">
+              <span class="uk">Функціональна куртка темно-сірого відтінку в утилітарному стилі з великою кількістю накладних кишень, клапанів і відділенням на рукаві. У поєднанні з базовою водолазкою пісочного кольору виглядає зібрано та лаконічно.</span>
+              <span class="en">A functional dark grey jacket in a utility style with plenty of patch pockets, flaps and a sleeve compartment. Paired with a basic sand-coloured turtleneck, it looks put together and understated.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+        <!-- 6. Бордо -->
+        <article class="card">
+          <div class="card-img">
+            <span class="tag"><span class="uk">Блейзер</span><span class="en">Blazer</span></span>
+            <img src="images/look6.jpe" alt="Burgundy fitted blazer" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Блейзер «Бордо»</span><span class="en">“Bordeaux” blazer</span></h3>
+              <div class="price">5 490 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Приталений жакет</span><span class="en">Fitted jacket</span></p>
+            <p class="desc">
+              <span class="uk">Елегантний блейзер глибокого винно-бордового відтінку з чіткими лацканами, акуратною посадкою та металевими ґудзиками. Універсальна модель, яка легко переходить із ділового образу у вечірній.</span>
+              <span class="en">An elegant blazer in a deep wine-burgundy shade with sharp lapels, a neat fit and metal buttons. A versatile piece that moves easily from a business look to an evening one.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Жінкам -->
+    <section class="collection alt" id="women">
+      <div class="section-head">
+        <h2><span class="uk">Жінкам</span><span class="en">Women</span></h2>
+        <p><span class="uk">3 позиції · Базові речі</span><span class="en">3 items · Essentials</span></p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Трикотаж</span><span class="en">Knitwear</span></span>
+            <img src="images/women1.jpg" alt="Red chunky knit sweater" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Джемпер «Рубін»</span><span class="en">“Ruby” sweater</span></h3>
+              <div class="price">2 490 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Об’ємна в’язка</span><span class="en">Chunky knit</span></p>
+            <p class="desc">
+              <span class="uk">Теплий джемпер насиченого червоного кольору з фактурною в’язкою, рукавами реглан і м’якими резинками. Яскравий акцент для зимового гардероба.</span>
+              <span class="en">A warm sweater in a rich red with textured knit, raglan sleeves and soft ribbed cuffs. A bright accent for a winter wardrobe.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Спідниця</span><span class="en">Skirt</span></span>
+            <img src="images/women2.jpg" alt="Pink flared midi skirt" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Спідниця «Рожевий кварц»</span><span class="en">“Rose Quartz” skirt</span></h3>
+              <div class="price">2 190 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Розкльошена міді</span><span class="en">Flared midi</span></p>
+            <p class="desc">
+              <span class="uk">Спідниця-міді ніжно-рожевого відтінку з м’якими складками та широким поясом. Красиво рухається та легко поєднується з трикотажем і сорочками.</span>
+              <span class="en">A soft pink midi skirt with gentle pleats and a wide waistband. It moves beautifully and pairs easily with knitwear and shirts.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Худі</span><span class="en">Hoodie</span></span>
+            <img src="images/women3.jpg" alt="Black oversized hoodie" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Худі «Нуар»</span><span class="en">“Noir” hoodie</span></h3>
+              <div class="price">2 290 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Вільний крій</span><span class="en">Relaxed fit</span></p>
+            <p class="desc">
+              <span class="uk">Чорне худі вільного крою з об’ємним капюшоном і щільними манжетами. Універсальна база для щоденних образів, яка не втрачає форму.</span>
+              <span class="en">A black relaxed-fit hoodie with a roomy hood and snug cuffs. A universal base for everyday looks that keeps its shape.</span>
+            </p>
+            <div class="sizes"><i>XS</i><i>S</i><i>M</i><i>L</i></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Чоловікам -->
+    <section class="collection" id="men">
+      <div class="section-head">
+        <h2><span class="uk">Чоловікам</span><span class="en">Men</span></h2>
+        <p><span class="uk">3 позиції · Базові речі</span><span class="en">3 items · Essentials</span></p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Верхній одяг</span><span class="en">Outerwear</span></span>
+            <img src="images/men1.jpg" alt="Navy sherpa fleece zip jacket" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Фліс «Північ»</span><span class="en">“Midnight” fleece</span></h3>
+              <div class="price">4 190 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Куртка з шерпа-флісу</span><span class="en">Sherpa fleece jacket</span></p>
+            <p class="desc">
+              <span class="uk">Теплий темно-синій фліс із фактурою букле, коміром-стійкою, двосторонньою блискавкою та кишенями. Контрастний кант додає охайності.</span>
+              <span class="en">A warm navy fleece with a bouclé texture, stand collar, two-way zip and pockets. Contrast piping adds a clean finish.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Штани</span><span class="en">Trousers</span></span>
+            <img src="images/men2.jpg" alt="Beige straight linen-look trousers" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Штани «Льон»</span><span class="en">“Linen” trousers</span></h3>
+              <div class="price">2 990 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Прямий крій</span><span class="en">Straight cut</span></p>
+            <p class="desc">
+              <span class="uk">Штани прямого крою пісочно-бежевого кольору з текстурою льону, бічними кишенями та гудзиком на поясі. Чудово виглядають і з кросівками, і з класичним взуттям.</span>
+              <span class="en">Straight-cut trousers in sandy beige with a linen-like texture, side pockets and a button waist. They look great with sneakers and with classic shoes.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img fit">
+            <span class="tag"><span class="uk">Блейзер</span><span class="en">Blazer</span></span>
+            <img src="images/men3.jpg" alt="Navy blue slim-fit blazer" loading="lazy">
+            <button class="add"><span class="uk">Додати в кошик</span><span class="en">Add to bag</span></button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3><span class="uk">Блейзер «Індиго»</span><span class="en">“Indigo” blazer</span></h3>
+              <div class="price">5 290 ₴</div>
+            </div>
+            <p class="subtitle"><span class="uk">Приталений жакет</span><span class="en">Slim-fit jacket</span></p>
+            <p class="desc">
+              <span class="uk">Класичний блейзер глибокого синього кольору з тонким малюнком, двома ґудзиками та нагрудною кишенею. Основа для ділових і вечірніх образів.</span>
+              <span class="en">A classic blazer in deep blue with a subtle pattern, two buttons and a chest pocket. The foundation for business and evening looks.</span>
+            </p>
+            <div class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about" id="about">
+      <h2><span class="uk">Одяг,<br>що говорить за вас</span><span class="en">Clothes that<br>speak for you</span></h2>
+      <p>
+        <span class="uk">NORDA — це український погляд на сучасну моду: чисті форми, якісні тканини й сміливі кольори.</span>
+        <span class="en">NORDA is a Ukrainian take on modern fashion: clean shapes, quality fabrics and bold colours.</span>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">NORDA<i></i></div>
+    <p>© 2026 NORDA. <span class="uk">Усі права захищено.</span><span class="en">All rights reserved.</span></p>
+  </footer>
+
+</body>
+</html>
